@@ -20,7 +20,7 @@ for root, dirs, files in os.walk(wave_dir):
     for file in files:
         if file.endswith('.wav') or file.endswith('.WAV'):
             wav_file = os.path.join(root, file)
-            output = os.path.join(root, f'{file[:-4]}.TSV')
+            output = os.path.join("result", f'{file[:-4]}.TSV')
             subprocess.run([
                 cherry_exe,
                 '-i', wav_file,
