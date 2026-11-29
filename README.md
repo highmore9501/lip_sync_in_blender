@@ -4,6 +4,8 @@
 
 一个 Blender 5.0 插件，导入口型文件并驱动角色网格的 Shape Key 生成嘴唇动画。
 
+同作者的另一个 Blender 插件 **MusicDoll**，负责乐器演奏动画：<https://musicdoll.online>
+
 支持两种口型生成工具：
 
 - [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync) — 生成 JSON 格式（8 口型：A~H + X）

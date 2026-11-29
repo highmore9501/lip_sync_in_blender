@@ -4,6 +4,8 @@
 
 A Blender 5.0 addon that imports lip sync files and drives mesh shape keys to generate lip-sync animation.
 
+Another Blender add-on by the same author, **MusicDoll**, handles instrument performance animation: <https://musicdoll.online>
+
 Supports two lip sync tools:
 
 - [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync) — JSON format (8 phonemes: A~H + X)
